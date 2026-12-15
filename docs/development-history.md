@@ -2,7 +2,7 @@
 
 ## English
 
-JobHunter reached a working local prototype stage. On October 20, 2026, real vacancy collection was confirmed during hands-on use: one search returned 268 listings before filtering, with five fresh results remaining. Work in Russia and SuperJob were both confirmed to return listings during earlier iterations. Filtering still needed refinement.
+On October 20, 2026, I ran JobHunter with real vacancies. One search returned 268 listings; five fresh results remained after filtering. Work in Russia and SuperJob returned listings in the early builds, though the filters still needed work.
 
 | Version | Milestone |
 | --- | --- |
@@ -25,13 +25,13 @@ JobHunter reached a working local prototype stage. On October 20, 2026, real vac
 
 Python/FastAPI, SQLite, HTML/CSS/JavaScript. Official API adapters or manual import feed normalization, scoring and the local database. A browser dashboard provides filters, notes, drafts and export. The scheduler requires the app to be running. No automatic application submission.
 
-The recovered 1.0 test report records 86 passing Python/API tests; 1.1 records 124 passing Python/API tests and a successful DOM/API integration scenario. These are historical reports, not a new test run. The final audit did not establish fresh live API access or full Windows acceptance for 1.1. This does not negate the earlier successful hands-on use.
+The original reports record 86 passing Python/API tests in 1.0 and 124 in 1.1, along with a successful DOM/API integration test in 1.1. Live API access and full Windows acceptance were not verified again for 1.1. No tests were rerun for this archive.
 
-Development is closed for now, by choice, after reaching a functional prototype. No restart date is announced.
+I've put development on hold. I haven't set a date to return to the project.
 
 ## Русский
 
-JobHunter дошел до рабочего локального прототипа. 20 октября 2026 года при практической проверке приложение получало реальные вакансии: один из поисков нашел 268 объявлений, после фильтрации осталось пять свежих. В ранних итерациях подтвердили получение вакансий из «Работы России» и SuperJob. Качество фильтрации еще требовало доработки.
+20 октября 2026 года я проверял JobHunter на реальных вакансиях. За один поиск нашлось 268 объявлений, после фильтрации осталось пять свежих. В ранних версиях работал сбор с «Работы России» и SuperJob, хотя сами фильтры еще требовали доработки.
 
 | Версия | Этап |
 | --- | --- |
@@ -54,8 +54,8 @@ JobHunter дошел до рабочего локального прототип
 
 Python/FastAPI, SQLite, HTML/CSS/JavaScript. Адаптеры API и ручной импорт передают данные на обработку и оценку, затем в локальную базу. Веб-панель позволяет фильтровать вакансии, сохранять заметки и черновики, экспортировать данные. Планировщик работает при запущенном приложении. Автоматической отправки откликов нет.
 
-В исторических отчетах зафиксированы 86 пройденных Python/API-тестов в 1.0 и 124 в 1.1, а также успешный сценарий DOM/API-интеграции в 1.1. Тесты сейчас повторно не запускались. Финальный аудит не подтверждал повторную проверку живых API и полноценную приемку 1.1 на Windows. Это не отменяет успешных запусков ранних версий.
+По отчетам в версии 1.0 прошли 86 Python/API-тестов, в 1.1 прошли 124 и сценарий DOM/API-интеграции. Повторный запуск тестов для архива не проводился. Доступ к реальным API и полная приемка на Windows в версии 1.1 остались неподтвержденными.
 
-Проект закрыт на неопределенный срок по решению автора. Даты возобновления разработки нет.
+Пока решил свернуть разработку. Дату возвращения к проекту не назначал.
 
 Исходные архивы в публичный репозиторий не загружены.
