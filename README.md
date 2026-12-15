@@ -4,17 +4,15 @@
 
 > **DISCONTINUED / ПРОЕКТ ЗАКРЫТ**
 >
-> Development is on hold indefinitely. This repository documents a working prototype and its history, not an available service.
+> I have put development on hold indefinitely. The app is no longer maintained.
 >
-> Разработка заморожена на неопределенный срок. Здесь сохранена история рабочего прототипа, а не действующий сервис поиска работы.
+> Разработка заморожена на неопределенный срок. Приложение больше не поддерживается.
 
 [English](#english) · [Русский](#русский) · [Technical history / Техническая история](docs/development-history.md)
 
 ## English
 
-JobHunter was a personal project for Windows. I wanted to spend less time browsing separate job boards and more time looking at vacancies that actually matched my schedule, experience and salary expectations.
-
-It grew from a small vacancy collector into a local workspace with a browser interface, its own database and a rule-based recommendation system.
+I made JobHunter for my own job search on Windows. The idea was to collect vacancies from several sites and filter them by my schedule, experience and salary expectations. The first version was a simple parser. I later added a browser interface, a local database and configurable scoring rules.
 
 ### What was built
 
@@ -29,23 +27,21 @@ It grew from a small vacancy collector into a local workspace with a browser int
 
 ### How it worked
 
-**Collect or import → normalize → score → review → save / prepare a draft.**
+The app collected or imported listings, normalized the data and scored each vacancy. Users could then review it, save it or prepare a draft.
 
 A Python/FastAPI server ran locally on Windows and served an HTML dashboard in the browser. The app did not automatically submit applications or read private conversations.
 
 ### Why I stopped
 
-The core local workflow was implemented, but reliable access to major job platforms remained the bottleneck. API adapters for Work in Russia, SuperJob and Zarplata.ru existed in the final recovered version, with different access requirements. Live access to the latter two was not established in the final audit; automatic collection from Avito was not implemented. The early hh.ru integration was removed from later versions.
+On October 20, I tested the app with real listings from Work in Russia and SuperJob. One search found 268 listings; five fresh vacancies remained after filtering. Access to other job sites was harder to arrange. Version 1.1 had API adapters for Work in Russia, SuperJob and Zarplata.ru, each with its own access requirements. The final audit did not confirm live access to SuperJob or Zarplata.ru. I never added automatic collection from Avito, and removed the early hh.ru integration.
 
-During hands-on testing on October 20, real vacancies were returned by Work in Russia and SuperJob. One search found 268 listings before filtering, with five fresh results remaining. I decided to put the project on hold until better conditions for integrations become available. There is no planned restart date.
+I decided to stop development for now because I couldn't get reliable access to the sources I needed. I haven't set a date to return to the project.
 
-**Last recovered build:** 1.1, October 28, 2026. Its archived test report records 124 passing Python/API tests and a passing DOM/API integration scenario. These results do not establish live API availability or a verified final Windows release.
+Last saved build: 1.1 (October 28, 2026). The test report records 124 passing Python/API tests and a successful DOM/API integration test. Live API access and final Windows acceptance remained unverified for this version.
 
 ## Русский
 
-JobHunter — личный проект для Windows. Хотелось перестать проверять десятки сайтов вручную и видеть вакансии, которые действительно подходят по графику, опыту и зарплате.
-
-Из небольшого парсера проект вырос в локальное приложение с собственной базой, веб-интерфейсом и системой оценки вакансий по заданным критериям.
+Я делал JobHunter для собственного поиска работы на Windows. Хотел собирать вакансии с нескольких сайтов и отбирать подходящие по графику, опыту и зарплате. Начал с простого парсера, потом добавил веб-интерфейс, локальную базу и настраиваемую оценку вакансий.
 
 ### Что успели реализовать
 
@@ -60,17 +56,17 @@ JobHunter — личный проект для Windows. Хотелось пер�
 
 ### Как работало приложение
 
-**Сбор или импорт → обработка данных → оценка → просмотр → сохранение или подготовка черновика.**
+Приложение собирало или импортировало вакансии, обрабатывало данные и рассчитывало оценку. Затем можно было просмотреть объявление, сохранить его или подготовить черновик отклика.
 
 На Windows запускался локальный сервер Python/FastAPI, а интерфейс открывался в браузере. Автоматической отправки откликов и чтения личных переписок не было.
 
 ### Почему проект закрыт
 
-Основные локальные функции были реализованы, однако стабильный доступ к крупным площадкам остался проблемой. В последней найденной версии были адаптеры «Работы России», SuperJob и Зарплаты.ру с разными требованиями к авторизации. Живой доступ к SuperJob и Зарплате.ру в финальном аудите не подтвержден; автоматический сбор с Авито не реализован. Ранний адаптер hh.ru был исключен из последующих версий.
+20 октября я проверял приложение на реальных вакансиях из «Работы России» и SuperJob. За один поиск нашлось 268 объявлений, после фильтрации осталось пять свежих. С подключением других площадок возникли сложности. В версии 1.1 были адаптеры «Работы России», SuperJob и Зарплаты.ру с разными требованиями к авторизации. В финальном аудите не удалось подтвердить живой доступ к SuperJob и Зарплате.ру. Автоматический сбор с Авито не добавил, а раннюю интеграцию hh.ru убрал.
 
-20 октября при практической проверке приложение получало реальные вакансии из «Работы России» и SuperJob. Один поиск нашел 268 объявлений, после фильтрации осталось пять свежих. Я решил свернуть разработку до лучших времен: для дальнейшего развития нужен надежный доступ к источникам. Даты возвращения к проекту нет.
+Без надежного доступа к нужным площадкам продолжать разработку было сложно. Решил свернуть проект до лучших времен. Когда вернусь к нему, пока не знаю.
 
-**Последняя найденная сборка:** 1.1 от 28 октября 2026 года. В сохраненном отчете зафиксированы 124 пройденных Python/API-теста и успешный сценарий DOM/API-интеграции. Это не подтверждает доступность реальных API или полноценную приемку последней версии на Windows.
+Последняя сохраненная сборка: 1.1 от 28 октября 2026 года. По отчету прошли 124 Python/API-теста и сценарий DOM/API-интеграции. Доступ к реальным API и полную приемку этой версии на Windows отдельно не подтвердили.
 
 ---
 
