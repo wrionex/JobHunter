@@ -4,9 +4,9 @@
 
 > **DISCONTINUED / ПРОЕКТ ЗАКРЫТ**
 >
-> Development has stopped. This repository documents the prototype, not an available job search service.
+> Development is on hold indefinitely. This repository documents a working prototype and its history, not an available service.
 >
-> Разработка прекращена. Здесь сохранена история прототипа, а не действующий сервис поиска работы.
+> Разработка заморожена на неопределенный срок. Здесь сохранена история рабочего прототипа, а не действующий сервис поиска работы.
 
 [English](#english) · [Русский](#русский) · [Technical history / Техническая история](docs/development-history.md)
 
@@ -37,7 +37,7 @@ A Python/FastAPI server ran locally on Windows and served an HTML dashboard in t
 
 The core local workflow was implemented, but reliable access to major job platforms remained the bottleneck. API adapters for Work in Russia, SuperJob and Zarplata.ru existed in the final recovered version, with different access requirements. Live access to the latter two was not established in the final audit; automatic collection from Avito was not implemented. The early hh.ru integration was removed from later versions.
 
-I decided to discontinue the project rather than maintain a service dependent on access I couldn't reliably obtain.
+During hands-on testing on October 20, real vacancies were returned by Work in Russia and SuperJob. One search found 268 listings before filtering, with five fresh results remaining. I decided to put the project on hold until better conditions for integrations become available. There is no planned restart date.
 
 **Last recovered build:** 1.1, October 28, 2026. Its archived test report records 124 passing Python/API tests and a passing DOM/API integration scenario. These results do not establish live API availability or a verified final Windows release.
 
@@ -68,7 +68,7 @@ JobHunter — личный проект для Windows. Хотелось пер�
 
 Основные локальные функции были реализованы, однако стабильный доступ к крупным площадкам остался проблемой. В последней найденной версии были адаптеры «Работы России», SuperJob и Зарплаты.ру с разными требованиями к авторизации. Живой доступ к SuperJob и Зарплате.ру в финальном аудите не подтвержден; автоматический сбор с Авито не реализован. Ранний адаптер hh.ru был исключен из последующих версий.
 
-Продолжать разработку без надежного доступа к источникам не имело смысла.
+20 октября при практической проверке приложение получало реальные вакансии из «Работы России» и SuperJob. Один поиск нашел 268 объявлений, после фильтрации осталось пять свежих. Я решил свернуть разработку до лучших времен: для дальнейшего развития нужен надежный доступ к источникам. Даты возвращения к проекту нет.
 
 **Последняя найденная сборка:** 1.1 от 28 октября 2026 года. В сохраненном отчете зафиксированы 124 пройденных Python/API-теста и успешный сценарий DOM/API-интеграции. Это не подтверждает доступность реальных API или полноценную приемку последней версии на Windows.
 
